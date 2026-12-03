@@ -5,7 +5,7 @@ Mobile courts inspect a kitchen once in years. KitchenProof verifies it every sh
 
 Team **SlipKnot** · Aethermind 2026 · Track: Industry and Enterprise Automation · SDG Target 2.1 (safe food for all), with 3.9
 
-- Live prototype: `https://<your-username>.github.io/kitchenproof/` *(replace after deploying)*
+- Live prototype: https://redwine356.github.io/kitchenproof/
 - Pitch deck: `<Google Drive PDF link>`
 - Video pitch: `<YouTube link>`
 
@@ -26,14 +26,20 @@ Bangladesh has 436,274 food service establishments (BBS 2021). The Bangladesh Fo
 
 ## Round 1 prototype (this repository)
 
-This repository holds **only a static frontend mockup and documentation**, as required by Aethermind rules 3.2 and 5.3. All data shown is sample data. There is no backend, database, API or AI code before December 11, 2026, 12:00 PM.
+This repository holds **only a static frontend mockup and documentation**, as required by Aethermind rules 3.2 and 5.3. All data shown is sample data. Every "AI" result in the mockup is a hard-coded example, and the camera view is an illustration. There is no backend, database, API or AI code before December 11, 2026, 12:00 PM.
+
+The mockup is clickable and walks through the whole loop. Results from the staff app update the manager screen in the same browser tab.
 
 | Screen | User | Shows |
 | --- | --- | --- |
-| 1. Staff app | Kitchen staff (phone) | Random prompt with countdown, live camera, AI result with violations and a fix |
-| 2. Manager | Branch manager | Today's score, checks per control point, AI findings |
-| 3. Chain dashboard | Chain head office | Branches ranked by hygiene score, 7-day trend, top violations |
-| 4. Public badge | Diners (QR scan) | 7-day verified hygiene score and check history |
+| Overview | Judges, visitors | The problem, the four-step loop, anti-cheating measures, a "Start the live demo" button |
+| 0. Admin setup | Restaurant admin | Registered critical zones with reference photos, what the AI checks per zone, GPS fence, check schedule, form to add a zone |
+| 1. Staff app | Kitchen staff (phone) | Waiting screen, then a random alarm: a single named zone, or a sweep of every critical zone. 2-minute countdown, live camera with reference overlay, authenticity checks, AI result with violation boxes, fix photo. Letting the timer run out shows a missed check. A side panel shows what the server and models do at each step |
+| 2. Manager | Branch manager | Live score (critical zones weighted × 2), timeline of today's random checks, control point table, alerts |
+| 3. Chain dashboard | Chain head office | Branches ranked by hygiene score, 7-day trend chart, top violations, branch needing attention |
+| 4. Public badge | Diners (QR scan) | Counter QR sticker and the public 7-day verified score page |
+
+Demo controls on the staff screen let you trigger either alarm type, pick a zone, force a pass or fail, or speed up the timer.
 
 Run locally: open `index.html` in a browser. There is no build step.
 
